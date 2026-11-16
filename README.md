@@ -82,6 +82,17 @@ October was made before the release but first pushed on 16 November, after it. I
 timestamp comes from a local commit and cannot be checked, so it is not part of the
 verified record. The first prediction that can be verified will be November 2026.
 
+### Unattended runs
+
+`.github/workflows/daily.yml` runs `nowcaster daily` every day at 03:17 UTC and commits
+what changed. Each run, safe to repeat:
+
+1. saves the Department of Consumer Affairs daily price page (gzipped, in
+   `data/collected/dca_pages/`) and rebuilds `data/collected/dca.csv`;
+2. if last month's CPI is out, this month's is not, and WFP has published this month's
+   prices: downloads prices and CPI, reruns the backtest and writes the prediction;
+3. if CPI is out for a predicted month with no score yet: downloads CPI and scores it.
+
 ## Run it
 
 ```
