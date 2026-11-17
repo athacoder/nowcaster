@@ -46,6 +46,15 @@ the ARIMA fallback in the 18 months without prices scores MAE 0.474, against 0.5
 without the fallback and 0.673 for ARIMA. Treat it as a design choice, not a measured
 gain; only live months can test it.
 
+**Tried and not adopted (post-hoc, 17 November 2026).** Two changes to the vegetable
+model, made after its backtest errors and one live month had been seen, were tested and
+rejected. The live model is unchanged.
+- Leaving months without vegetable prices out of its training, instead of reading them
+  as "no price change": MAE rose from 0.516 to 0.546 (paired test p = 0.051), and in 2026
+  from 0.564 to 0.649.
+- Building its interval only from months with vegetable prices: the 95% interval covered
+  92.1% of 76 months, against 95.7% of 94 months for the current method.
+
 The model list and the feature list were fixed before any model was scored. Gradient
 boosting was planned only if the ridge models showed a gain; they did not, so it was not
 run.

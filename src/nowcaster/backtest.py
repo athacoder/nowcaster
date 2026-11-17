@@ -35,13 +35,15 @@ def run_with_features(
 ) -> pd.DataFrame:
     """Like `run`, for models that also see price features: the rows for months before
     the target, and the target month's own row. Nothing later than the target month."""
+    missing = pd.Series(np.nan, index=features.columns)  # CPI out before the price file
     rows = []
     for target in series.index[series.index >= first]:
         history = series[series.index < target]
         past = features[features.index < target]
+        now = features.loc[target] if target in features.index else missing
         row: dict[str, object] = {"period": target}
         for name, model in models.items():
-            row[name] = model(history, past, features.loc[target])
+            row[name] = model(history, past, now)
         rows.append(row)
     return pd.DataFrame(rows).set_index("period")
 

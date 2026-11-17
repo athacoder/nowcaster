@@ -68,3 +68,17 @@ def test_ridge_models_run_with_missing_prices() -> None:
     for model in (models.arima_plus_ridge, models.seasonal_plus_ridge):
         value = model(series[series.index < target], table[table.index < target], now)
         assert np.isfinite(value)
+
+
+def test_run_with_features_survives_cpi_released_before_prices() -> None:
+    table = features.build(_price_index())
+    series = pd.Series(0.1, index=pd.period_range("2012-02", periods=60, freq="M"))
+    assert series.index[-1] not in table.index  # one month past the last price
+    seen: list[bool] = []
+
+    def spy(history: pd.Series, past: pd.DataFrame, now: pd.Series) -> float:
+        seen.append(bool(now.isna().all()))
+        return 0.0
+
+    backtest.run_with_features(series, table, {"spy": spy}, series.index[-2])
+    assert seen == [False, True]
