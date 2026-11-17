@@ -19,11 +19,22 @@ def _predictions(folder: Path, months: list[str], scored: list[str]) -> None:
     )
 
 
-def test_target_month_skips_months_already_released(tmp_path: Path) -> None:
+def test_target_month_skips_and_reports_months_already_released(tmp_path: Path) -> None:
     _predictions(tmp_path, ["2026-10"], scored=[])
     out = {pd.Period("2026-11"), pd.Period("2026-12")}
-    assert daily.target_month(tmp_path, lambda m: m in out) == pd.Period("2027-01")
-    assert daily.target_month(tmp_path, lambda m: False) == pd.Period("2026-11")
+    month, missed = daily.target_month(tmp_path, lambda m: m in out)
+    assert month == pd.Period("2027-01")
+    assert missed == [pd.Period("2026-11"), pd.Period("2026-12")]
+    assert daily.target_month(tmp_path, lambda m: False) == (pd.Period("2026-11"), [])
+
+
+def test_logged_months_reads_publication_csv(tmp_path: Path) -> None:
+    assert daily.logged_months(tmp_path) == set()
+    (tmp_path / "publication.csv").write_text(
+        "month,published,verified_before_release,note\n2026-10,2026-11-16,false,late\n",
+        encoding="utf-8",
+    )
+    assert daily.logged_months(tmp_path) == {"2026-10"}
 
 
 def test_unscored_lists_months_without_an_actual(tmp_path: Path) -> None:

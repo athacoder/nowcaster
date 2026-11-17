@@ -18,15 +18,25 @@ def predicted_months(predictions_dir: Path) -> list[pd.Period]:
     )
 
 
-def target_month(predictions_dir: Path, released: Released) -> pd.Period:
-    """The first month after the last prediction whose CPI is not out yet.
-
-    A month whose CPI came out before it was predicted is skipped, not predicted late.
+def target_month(predictions_dir: Path, released: Released) -> tuple[pd.Period, list[pd.Period]]:
+    """The first month after the last prediction whose CPI is not out yet, and the months
+    passed over on the way: their CPI came out before they were predicted, so they are
+    missed, never predicted late.
     """
     month = predicted_months(predictions_dir)[-1] + 1
+    missed = []
     while released(month):
+        missed.append(month)
         month += 1
-    return month
+    return month, missed
+
+
+def logged_months(predictions_dir: Path) -> set[str]:
+    """Months already listed in `publication.csv`."""
+    path = predictions_dir / "publication.csv"
+    if not path.exists():
+        return set()
+    return set(pd.read_csv(path, dtype=str)["month"])
 
 
 def unscored(predictions_dir: Path) -> list[pd.Period]:

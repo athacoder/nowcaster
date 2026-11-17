@@ -195,7 +195,17 @@ def _daily(args: argparse.Namespace) -> int:
             return mospi.released(legacy, month)
 
         cpi_fetched = False
-        month = daily.target_month(PREDICTIONS, released)
+        month, missed = daily.target_month(PREDICTIONS, released)
+        logged = daily.logged_months(PREDICTIONS)
+        for gap in missed:
+            if str(gap) in logged:
+                continue
+            # Logged once, and the run fails that day, so a gap in the record is never silent.
+            print(f"predict: MISSED {gap}: its CPI came out before a prediction was made")
+            with (PREDICTIONS / "publication.csv").open("a", encoding="utf-8") as file:
+                file.write(f"{gap},{date.today()},false,missed: CPI released before any "
+                           "prediction was made\n")
+            failed = True
         wfp_through = wfp.published_through(polite.get(wfp.PACKAGE_URL).json())
         if not released(month - 1):
             print(f"predict: waiting for CPI for {month - 1}, which {month} is built on")
