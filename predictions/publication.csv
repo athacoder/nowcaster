@@ -1,2 +1,3 @@
 month,published,verified_before_release,note
 2026-10,2026-11-16,false,Made 2026-11-11 04:57 UTC but first pushed 2026-11-16 after the October CPI release; the local timestamp cannot be verified
+2026-11,2026-12-14,false,missed: CPI released before any prediction was made
