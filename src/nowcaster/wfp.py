@@ -37,7 +37,8 @@ def published_through(package: dict[str, Any]) -> pd.Period:
     month counts as published here; `load` drops it later and `live.make` falls back.
     """
     end = package["result"]["dataset_date"].strip("[]").split(" TO ")[1]
-    return pd.Period(end[:7], freq="M")
+    period: pd.Period = pd.Period(end[:7], freq="M")
+    return period
 
 
 def load(path: Path) -> pd.DataFrame:
