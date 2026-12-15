@@ -33,6 +33,7 @@ PREDICTIONS = Path("predictions")
 WFP_FILE = RAW / "wfp" / "wfp_food_prices_ind.csv"
 DCA_PAGES = Path("data/collected/dca_pages")
 DCA_TABLE = Path("data/collected/dca.csv")
+DCA_OUTAGE = Path("data/collected/dca_outage.csv")
 FIRST_FORECAST = pd.Period("2016-01", freq="M")  # leaves five years to fit on
 
 
@@ -189,10 +190,16 @@ def _daily(args: argparse.Namespace) -> int:
         try:
             print(f"dca: saved {dca.fetch(DCA_PAGES, polite)}")
             print(f"dca: {DCA_TABLE} has {dca.write_table(DCA_PAGES, DCA_TABLE)} rows")
+            daily.dca_outage(DCA_OUTAGE, ok=True, today=date.today())
         except (httpx.HTTPError, ValueError) as error:
-            # A lost price day must not block a prediction; the run still ends as failed.
-            print(f"dca: FAILED: {error}")
-            failed = True
+            # A lost price day must not block a prediction. Only an outage's first day fails
+            # the run; later days are logged, so other failures still stand out.
+            if daily.dca_outage(DCA_OUTAGE, ok=False, today=date.today()):
+                print(f"dca: FAILED, outage starts today: {error}")
+                failed = True
+            else:
+                since = DCA_OUTAGE.read_text(encoding="utf-8").strip().split(",")[1]
+                print(f"dca: still down since {since}: {error}")
 
         def released(month: pd.Period) -> bool:
             return mospi.released(legacy, month)

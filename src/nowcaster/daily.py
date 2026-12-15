@@ -54,6 +54,22 @@ def target_month(predictions_dir: Path, released: Released) -> tuple[pd.Period, 
     return month, missed
 
 
+def dca_outage(status_path: Path, ok: bool, today: date) -> bool:
+    """Record whether today's DCA fetch worked; True only on the first day of an outage.
+
+    The page was down for weeks from 10 December 2026, and failing every night for it
+    buried any other failure under the same email. The file is committed by the workflow,
+    so the state carries from one run to the next.
+    """
+    if ok:
+        status_path.unlink(missing_ok=True)
+        return False
+    if status_path.exists():
+        return False
+    status_path.write_text(f"down_since,{today}\n", encoding="utf-8")
+    return True
+
+
 def logged_months(predictions_dir: Path) -> set[str]:
     """Months already listed in `publication.csv`."""
     path = predictions_dir / "publication.csv"

@@ -99,7 +99,9 @@ The first prediction that can be verified will be December 2026.
 what changed. Each run, safe to repeat:
 
 1. saves the Department of Consumer Affairs daily price page (gzipped, in
-   `data/collected/dca_pages/`) and rebuilds `data/collected/dca.csv`;
+   `data/collected/dca_pages/`) and rebuilds `data/collected/dca.csv`. If the page is
+   down, only the first day fails the run; later days are logged and
+   `data/collected/dca_outage.csv` holds the start date until the page is back;
 2. if last month's CPI is out, this month's is not, and WFP has published this month's
    prices: downloads prices and CPI, reruns the backtest and writes the prediction.
    If WFP has still not published the month by the 9th of the next month, it predicts

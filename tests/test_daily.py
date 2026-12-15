@@ -39,6 +39,16 @@ def test_price_decision_waits_for_wfp_until_the_deadline_then_falls_back() -> No
     assert daily.price_decision(month, pd.Period("2026-12"), date(2027, 1, 11)) == "predict"
 
 
+def test_dca_outage_alerts_once_per_outage(tmp_path: Path) -> None:
+    status = tmp_path / "dca_outage.csv"
+    assert daily.dca_outage(status, ok=False, today=date(2026, 12, 10))  # first day
+    assert not daily.dca_outage(status, ok=False, today=date(2026, 12, 11))
+    assert status.read_text(encoding="utf-8") == "down_since,2026-12-10\n"
+    assert not daily.dca_outage(status, ok=True, today=date(2026, 12, 12))
+    assert not status.exists()
+    assert daily.dca_outage(status, ok=False, today=date(2026, 12, 20))  # a new outage
+
+
 def test_logged_months_reads_publication_csv(tmp_path: Path) -> None:
     assert daily.logged_months(tmp_path) == set()
     (tmp_path / "publication.csv").write_text(
