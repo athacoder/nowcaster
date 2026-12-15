@@ -1,4 +1,5 @@
 import gzip
+from datetime import date
 from pathlib import Path
 
 import httpx
@@ -26,6 +27,16 @@ def test_target_month_skips_and_reports_months_already_released(tmp_path: Path) 
     assert month == pd.Period("2027-01")
     assert missed == [pd.Period("2026-11"), pd.Period("2026-12")]
     assert daily.target_month(tmp_path, lambda m: False) == (pd.Period("2026-11"), [])
+
+
+def test_price_decision_waits_for_wfp_until_the_deadline_then_falls_back() -> None:
+    month = pd.Period("2026-12")
+    assert daily.wfp_deadline(month) == date(2027, 1, 9)
+    assert daily.price_decision(month, pd.Period("2026-12"), date(2027, 1, 3)) == "predict"
+    assert daily.price_decision(month, pd.Period("2026-11"), date(2027, 1, 8)) == "wait"
+    assert daily.price_decision(month, pd.Period("2026-11"), date(2027, 1, 9)) == "fallback"
+    # A file published after the deadline is still used if it arrives in time.
+    assert daily.price_decision(month, pd.Period("2026-12"), date(2027, 1, 11)) == "predict"
 
 
 def test_logged_months_reads_publication_csv(tmp_path: Path) -> None:

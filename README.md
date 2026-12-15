@@ -89,7 +89,9 @@ in `predictions/publication.csv`.
 
 October was made before the release but first pushed on 16 November, after it. Its
 timestamp comes from a local commit and cannot be checked, so it is not part of the
-verified record. The first prediction that can be verified will be November 2026.
+verified record. November 2026 was missed: WFP had not published November's prices
+when its CPI came out on 12 December, and the daily run had no rule for a late file.
+The first prediction that can be verified will be December 2026.
 
 ### Unattended runs
 
@@ -99,7 +101,11 @@ what changed. Each run, safe to repeat:
 1. saves the Department of Consumer Affairs daily price page (gzipped, in
    `data/collected/dca_pages/`) and rebuilds `data/collected/dca.csv`;
 2. if last month's CPI is out, this month's is not, and WFP has published this month's
-   prices: downloads prices and CPI, reruns the backtest and writes the prediction;
+   prices: downloads prices and CPI, reruns the backtest and writes the prediction.
+   If WFP has still not published the month by the 9th of the next month, it predicts
+   with the ARIMA fallback instead (`"fallback": "WFP prices not published by the
+   deadline"`), so a late price file cannot cost a month. Rule added 15 December 2026,
+   before the first month it applies to;
 3. if CPI is out for a predicted month with no score yet: downloads CPI and scores it.
 
 ## Run it

@@ -28,7 +28,8 @@ def make(
     Fallback rule, written 2026-11-16 before any live month it applies to: when the target
     month has no tomato, onion and potato prices (WFP copied or skipped the month), ARIMA
     is the primary forecast and the file says so. The caller must first check that the
-    price file has been published for the month, or this rule would fire on a delay.
+    price file has been published for the month, or this rule would fire on a delay; past
+    `daily.wfp_deadline` it fires on purpose (rule added 2026-12-15).
     """
     month = series.index[-1] + 1
     has_prices = bool(

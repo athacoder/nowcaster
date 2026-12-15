@@ -143,9 +143,11 @@ def _predict(args: argparse.Namespace) -> int:
         print(f"{path} exists; a prediction is never overwritten")
         return 1
     package = json.loads((RAW / "wfp" / "hdx_package.json").read_text(encoding="utf-8"))
-    if wfp.published_through(package) < month:
-        # Without this check a late price file would trigger the ARIMA fallback.
-        print(f"WFP has not published {month} yet; run `nowcaster fetch wfp` later")
+    wfp_late = wfp.published_through(package) < month
+    if wfp_late and not args.late_wfp:
+        # Without this check a late price file would trigger the ARIMA fallback early.
+        print(f"WFP has not published {month} yet; run `nowcaster fetch wfp` later, or "
+              f"pass --late-wfp from {daily.wfp_deadline(month)}")
         return 1
     table = features.build(wfp.national_index(wfp.load(WFP_FILE))[0])
     forecasts = pd.read_csv(PROCESSED / "backtest.csv", index_col=0)
@@ -160,6 +162,7 @@ def _predict(args: argparse.Namespace) -> int:
     prediction = {
         "made_at": datetime.now(UTC).isoformat(timespec="seconds"),
         **prediction,
+        **({"fallback": "WFP prices not published by the deadline"} if wfp_late else {}),
         "cpi_through": str(series.index[-1]),
         **_vintage(),
     }
@@ -207,21 +210,28 @@ def _daily(args: argparse.Namespace) -> int:
                            "prediction was made\n")
             failed = True
         wfp_through = wfp.published_through(polite.get(wfp.PACKAGE_URL).json())
+        decision = daily.price_decision(month, wfp_through, date.today())
         if not released(month - 1):
             print(f"predict: waiting for CPI for {month - 1}, which {month} is built on")
-        elif wfp_through < month:
+        elif decision == "wait":
             print(f"predict: waiting for WFP prices for {month} (published through "
-                  f"{wfp_through})")
+                  f"{wfp_through}) until {daily.wfp_deadline(month)}")
         else:
-            print(f"predict: CPI for {month} is not out and WFP has it; predicting")
+            late = decision == "fallback"
+            if late:
+                print(f"predict: WFP has not published {month} by "
+                      f"{daily.wfp_deadline(month)}; predicting with the ARIMA fallback")
+            else:
+                print(f"predict: CPI for {month} is not out and WFP has it; predicting")
             wfp.fetch(RAW / "wfp", polite)
             mospi.fetch(RAW / "mospi", legacy, date.today().year)
             cpi_fetched = True
-            if _backtest(no_args) or _predict(no_args):
+            if _backtest(no_args) or _predict(argparse.Namespace(late_wfp=late)):
                 return 1
+            note = "ARIMA fallback, WFP late; " if late else ""
             with (PREDICTIONS / "publication.csv").open("a", encoding="utf-8") as file:
-                file.write(f"{month},{date.today()},true,committed and pushed by the daily "
-                           "run before the release; the GitHub push time is the proof\n")
+                file.write(f"{month},{date.today()},true,{note}committed and pushed by the "
+                           "daily run before the release; the GitHub push time is the proof\n")
 
         to_score = [month for month in daily.unscored(PREDICTIONS) if released(month)]
         if not to_score:
@@ -249,6 +259,9 @@ def main(argv: list[str] | None = None) -> int:
     run = sub.add_parser("backtest", help="backtest baselines and price models")
     run.set_defaults(func=_backtest)
     predict = sub.add_parser("predict", help="forecast the next unreleased month")
+    predict.add_argument("--late-wfp", action="store_true",
+                         help="predict with the ARIMA fallback when WFP has not published "
+                              "the month (the daily run uses this from the deadline)")
     predict.set_defaults(func=_predict)
     sub.add_parser("score", help="score predictions against released CPI").set_defaults(
         func=_score

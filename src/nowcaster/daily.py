@@ -4,11 +4,34 @@ Kept apart from the I/O in `cli._daily` so each rule has a test.
 """
 
 from collections.abc import Callable
+from datetime import date
 from pathlib import Path
+from typing import Literal
 
 import pandas as pd
 
 Released = Callable[[pd.Period], bool]
+
+# WFP usually publishes month t around the 5th of t+1 and the CPI comes out around the 12th.
+# The 2026-11 file was still missing on 14 December, after the release, so that month was
+# missed. Waiting past the 9th risks another miss, since GitHub has started scheduled runs
+# up to 16 hours late. Rule written 2026-12-15, before the first month it applies to.
+WFP_DEADLINE_DAY = 9
+
+
+def wfp_deadline(month: pd.Period) -> date:
+    """The day from which `month` is predicted without its WFP prices."""
+    following = month + 1
+    return date(following.year, following.month, WFP_DEADLINE_DAY)
+
+
+def price_decision(
+    month: pd.Period, wfp_through: pd.Period, today: date
+) -> Literal["predict", "wait", "fallback"]:
+    """Predict once WFP has `month`; wait for it until the deadline; then fall back."""
+    if wfp_through >= month:
+        return "predict"
+    return "fallback" if today >= wfp_deadline(month) else "wait"
 
 
 def predicted_months(predictions_dir: Path) -> list[pd.Period]:
