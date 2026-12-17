@@ -8,6 +8,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: daily
@@ -25,6 +26,11 @@ jobs:
       - run: python -m pip install -e .
       # Saves today's price page; predicts or scores only when a month calls for it.
       - run: nowcaster daily
+      # Opens an issue for a verified month outside its 95% interval; never retrains.
+      - run: nowcaster alert
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
       - name: Commit and push what changed
         # Runs even after a failed step, so a saved page or prediction is not lost.
         if: ${{ !cancelled() }}

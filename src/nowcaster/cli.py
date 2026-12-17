@@ -22,6 +22,7 @@ from nowcaster import (
     mapping,
     models,
     mospi,
+    report,
     target,
     wfp,
 )
@@ -35,6 +36,8 @@ DCA_PAGES = Path("data/collected/dca_pages")
 DCA_TABLE = Path("data/collected/dca.csv")
 DCA_OUTAGE = Path("data/collected/dca_outage.csv")
 FIRST_FORECAST = pd.Period("2016-01", freq="M")  # leaves five years to fit on
+ALERTS = PREDICTIONS / "alerts.csv"
+REPO_URL = "https://github.com/athacoder/nowcaster"
 
 
 def _fetch(args: argparse.Namespace) -> int:
@@ -181,6 +184,38 @@ def _score(args: argparse.Namespace) -> int:
     return 0
 
 
+def _report(args: argparse.Namespace) -> int:
+    """Build the status site and JSON API in `--out` from the committed files."""
+    index = report.build(PREDICTIONS, DCA_TABLE.parent, PROCESSED / "backtest.csv",
+                         Path(args.out), REPO_URL, date.today())
+    print(f"wrote {index}")
+    return 0
+
+
+def _alert(args: argparse.Namespace) -> int:
+    """Open one GitHub issue per verified month that fell outside its 95% interval."""
+    alerted = set(pd.read_csv(ALERTS, dtype=str)["month"]) if ALERTS.exists() else set()
+    misses = report.new_misses(report.record(PREDICTIONS), alerted)
+    for miss in misses:
+        title = f"Live miss: {miss['month']} outside the 95% interval"
+        body = (f"Forecast {miss['forecast']:+.3f}, actual {miss['actual']:+.3f} "
+                f"(model `{miss['model']}`, made {miss['made_at']}).\n\n"
+                "No retrain or model switch follows from one miss. Write the cause here and "
+                "link it from the record.")
+        if args.dry_run:
+            print(f"would open: {title}")
+            continue
+        subprocess.run(["gh", "issue", "create", "--title", title, "--body", body], check=True)
+        with ALERTS.open("a", encoding="utf-8") as file:
+            if file.tell() == 0:
+                file.write("month,opened\n")
+            file.write(f"{miss['month']},{date.today()}\n")
+        print(f"opened: {title}")
+    if not misses:
+        print("alert: no new misses")
+    return 0
+
+
 def _daily(args: argparse.Namespace) -> int:
     """One unattended run; safe to repeat. Commits and pushes are left to the caller."""
     polite, legacy = PoliteClient(), PoliteClient(legacy_tls=True)
@@ -274,6 +309,12 @@ def main(argv: list[str] | None = None) -> int:
         func=_score
     )
     sub.add_parser("daily", help=_daily.__doc__).set_defaults(func=_daily)
+    rep = sub.add_parser("report", help=_report.__doc__)
+    rep.add_argument("--out", default="site")
+    rep.set_defaults(func=_report)
+    alert = sub.add_parser("alert", help=(_alert.__doc__ or "").replace("%", "%%"))
+    alert.add_argument("--dry-run", action="store_true")
+    alert.set_defaults(func=_alert)
 
     args = parser.parse_args(argv)
     result: int = args.func(args)

@@ -7,6 +7,8 @@ The Ministry of Statistics (MoSPI) publishes each month's Consumer Price Index a
 the daily prices to estimate the month's change in the CPI Food and Beverages index
 before the release, and scores every method against simple baselines.
 
+**[Live status page](https://athacoder.github.io/nowcaster/)**: latest forecast, live record, inputs and a JSON API, rebuilt after every daily run.
+
 **Status:** backtested, with calibrated intervals. The first live prediction (October
 2026) is in [predictions/](predictions/).
 
@@ -109,6 +111,15 @@ what changed. Each run, safe to repeat:
    deadline"`), so a late price file cannot cost a month. Rule added 15 December 2026,
    before the first month it applies to;
 3. if CPI is out for a predicted month with no score yet: downloads CPI and scores it.
+4. `nowcaster alert`: if a month that was pushed before its release lands outside its
+   95% interval, opens a GitHub issue with the forecast and the actual. Nothing is
+   retrained or switched on one miss: the models are refitted every month anyway, and
+   changing them after a miss would be tuning on the test set.
+
+`.github/workflows/pages.yml` then rebuilds the [status page](https://athacoder.github.io/nowcaster/)
+with `nowcaster report`: the latest forecast and intervals, forecast against actual for
+recent backtest months (grey) and live months (blue), the live record including missed and
+unverified months, input health, and `api/latest.json`, `api/record.json`, `api/health.json`.
 
 ## Run it
 
@@ -123,6 +134,7 @@ nowcaster backtest        # the tables above; about 4 minutes
 nowcaster predict         # next unreleased month, into predictions/
 nowcaster score           # after the release
 nowcaster daily           # all of the above, only when needed (what the workflow runs)
+nowcaster report          # status site into site/ (what the pages workflow deploys)
 ```
 
 Checks: `ruff check src tests`, `mypy`, `pytest`.

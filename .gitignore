@@ -10,3 +10,6 @@ dist/
 # downloaded source data: fetch it again with `nowcaster fetch`
 data/raw/
 data/processed/
+
+# built by `nowcaster report` and deployed by the pages workflow
+site/

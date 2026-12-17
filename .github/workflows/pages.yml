@@ -1,0 +1,52 @@
+name: pages
+
+# Rebuilds the status site after every daily run. A push made with GITHUB_TOKEN does not
+# trigger other workflows, so workflow_run is what chains this to the daily commit.
+on:
+  workflow_run:
+    workflows: [daily]
+    types: [completed]
+  push:
+    branches: [main]
+    paths: ["src/**", "predictions/**", ".github/workflows/pages.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+      - run: python -m pip install -e .
+      # The backtest is rebuilt from source data so the chart matches what `predict` uses.
+      # If a source is down, the site is still built, without the backtest chart.
+      - run: nowcaster fetch wfp && nowcaster fetch mospi && nowcaster backtest
+        continue-on-error: true
+      - run: nowcaster report --out site
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
