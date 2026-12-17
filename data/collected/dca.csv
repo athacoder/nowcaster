@@ -185,6 +185,68 @@ date,commodity,unit,price_type,price
 2025-11-17,Vanaspati (Packed),100 Kg,wholesale,14491.15
 2025-11-17,Wheat,1 Kg,retail,31.69
 2025-11-17,Wheat,100 Kg,wholesale,2851.69
+2025-12-16,Atta (Wheat),1 Kg,retail,37.14
+2025-12-16,Atta (Wheat),100 Kg,wholesale,3302.36
+2025-12-16,Bajra (whole),1 Kg,retail,38.09
+2025-12-16,Banana,1 Kg,retail,47.44
+2025-12-16,Besan,1 Kg,retail,96.62
+2025-12-16,Black Pepper (whole),100 gm,retail,87.22
+2025-12-16,Brinjal,1 Kg,retail,45.31
+2025-12-16,Butter (Pasteurised),100 gm,retail,59.03
+2025-12-16,Coriander (whole),250 gm,retail,37.53
+2025-12-16,Cummin Seed (whole),100 gm,retail,41.31
+2025-12-16,Desi Ghee,1 Kg,retail,675.24
+2025-12-16,Eggs,1 Dozen,retail,84.2
+2025-12-16,Gram Dal,1 Kg,retail,86.78
+2025-12-16,Gram Dal,100 Kg,wholesale,7858.56
+2025-12-16,Gram Dal(Bharat Dal Adjusted),1 Kg,retail,82.77
+2025-12-16,Gram Dal(Bharat Dal Adjusted),100 Kg,wholesale,6688.78
+2025-12-16,Groundnut Oil (Packed),1 Kg,retail,188.19
+2025-12-16,Groundnut Oil (Packed),100 Kg,wholesale,17817.37
+2025-12-16,Gur,1 Kg,retail,57.29
+2025-12-16,Gur,100 Kg,wholesale,5014.86
+2025-12-16,Jowar (whole),1 Kg,retail,43.67
+2025-12-16,Maida (wheat),1 Kg,retail,41.99
+2025-12-16,Masoor Dal,1 Kg,retail,89.7
+2025-12-16,Masoor Dal,100 Kg,wholesale,8162.58
+2025-12-16,Milk (₹/ltr),1 Ltr,retail,59.32
+2025-12-16,Milk (₹/ltr),100 Ltr,wholesale,5600.87
+2025-12-16,Moong Dal,1 Kg,retail,110.41
+2025-12-16,Moong Dal,100 Kg,wholesale,10106.22
+2025-12-16,Mustard Oil (Packed),1 Kg,retail,186.37
+2025-12-16,Mustard Oil (Packed),100 Kg,wholesale,17663.58
+2025-12-16,Onion,1 Kg,retail,28.2
+2025-12-16,Onion,100 Kg,wholesale,2198.12
+2025-12-16,Palm Oil (Packed),1 Kg,retail,133.09
+2025-12-16,Palm Oil (Packed),100 Kg,wholesale,12481.79
+2025-12-16,Potato,1 Kg,retail,25.87
+2025-12-16,Potato,100 Kg,wholesale,1989.55
+2025-12-16,Ragi (whole),1 kg,retail,54.02
+2025-12-16,Red Chillies (whole),100 gm,retail,27.63
+2025-12-16,Rice,1 Kg,retail,43.12
+2025-12-16,Rice,100 Kg,wholesale,3857.31
+2025-12-16,Salt Pack (Iodised),1 Kg,retail,21.54
+2025-12-16,Salt Pack (Iodised),100 Kg,wholesale,1815.28
+2025-12-16,Soya Oil (Packed),1 Kg,retail,146.8
+2025-12-16,Soya Oil (Packed),100 Kg,wholesale,13787.36
+2025-12-16,Sugar,1 Kg,retail,46.59
+2025-12-16,Sugar,100 Kg,wholesale,4329.86
+2025-12-16,Suji (whole),1 Kg,retail,47.05
+2025-12-16,Sunflower Oil (Packed),1 Kg,retail,165.57
+2025-12-16,Sunflower Oil (Packed),100 Kg,wholesale,15781.7
+2025-12-16,Tea Loose,1 Kg,retail,271.89
+2025-12-16,Tea Loose,100 Kg,wholesale,24514.66
+2025-12-16,Tomato,1 Kg,retail,48.94
+2025-12-16,Tomato,100 Kg,wholesale,3949.82
+2025-12-16,Tur/Arhar Dal,1 Kg,retail,115.81
+2025-12-16,Tur/Arhar Dal,100 Kg,wholesale,10609.94
+2025-12-16,Turmeric (powder),50 gm,retail,16.29
+2025-12-16,Urad Dal,1 Kg,retail,113.68
+2025-12-16,Urad Dal,100 Kg,wholesale,10389.25
+2025-12-16,Vanaspati (Packed),1 Kg,retail,156.42
+2025-12-16,Vanaspati (Packed),100 Kg,wholesale,14449.08
+2025-12-16,Wheat,1 Kg,retail,31.73
+2025-12-16,Wheat,100 Kg,wholesale,2860.36
 2026-10-09,Atta (Wheat),1 Kg,retail,37.61
 2026-10-09,Atta (Wheat),100 Kg,wholesale,3343.04
 2026-10-09,Bajra (whole),1 Kg,retail,38.77
@@ -1373,3 +1435,465 @@ date,commodity,unit,price_type,price
 2026-11-17,Vanaspati (Packed),100 Kg,wholesale,15997.21
 2026-11-17,Wheat,1 Kg,retail,32.82
 2026-11-17,Wheat,100 Kg,wholesale,2951.85
+2026-12-09,Atta (Wheat),1 Kg,retail,38.04
+2026-12-09,Atta (Wheat),100 Kg,wholesale,3390.87
+2026-12-09,Bajra (whole),1 Kg,retail,38.95
+2026-12-09,Banana,1 Kg,retail,48.65
+2026-12-09,Besan,1 Kg,retail,100.47
+2026-12-09,Black Pepper (whole),100 gm,retail,89.61
+2026-12-09,Brinjal,1 Kg,retail,42.76
+2026-12-09,Broken Rice,1 Kg,retail,34.95
+2026-12-09,Broken Rice,100 Kg,wholesale,3060.9
+2026-12-09,Butter (Pasteurised),100 gm,retail,61.96
+2026-12-09,Coriander (whole),250 gm,retail,46.01
+2026-12-09,Cummin Seed (whole),100 gm,retail,41.14
+2026-12-09,Desi Ghee,1 Kg,retail,717.32
+2026-12-09,Eggs,1 Dozen,retail,85.77
+2026-12-09,Garlic,250 gm,retail,45.74
+2026-12-09,Ginger,250 gm,retail,30.89
+2026-12-09,Gram Dal,1 Kg,retail,96.57
+2026-12-09,Gram Dal,100 Kg,wholesale,8864.65
+2026-12-09,Gram Dal(Bharat Dal Adjusted),1 Kg,retail,91.08
+2026-12-09,Gram Dal(Bharat Dal Adjusted),100 Kg,wholesale,7543.95
+2026-12-09,Groundnut Oil (Packed),1 Kg,retail,212.38
+2026-12-09,Groundnut Oil (Packed),100 Kg,wholesale,20135.94
+2026-12-09,Gur,1 Kg,retail,67.51
+2026-12-09,Gur,100 Kg,wholesale,5999.77
+2026-12-09,Jowar (whole),1 Kg,retail,46.67
+2026-12-09,Maida (wheat),1 Kg,retail,43.35
+2026-12-09,Masoor Dal,1 Kg,retail,91.09
+2026-12-09,Masoor Dal,100 Kg,wholesale,8255.08
+2026-12-09,Milk (₹/ltr),1 Ltr,retail,62.43
+2026-12-09,Milk (₹/ltr),100 Ltr,wholesale,5870.94
+2026-12-09,Moong Dal,1 Kg,retail,115.66
+2026-12-09,Moong Dal,100 Kg,wholesale,10620.16
+2026-12-09,Mustard Oil (Packed),1 Kg,retail,224.44
+2026-12-09,Mustard Oil (Packed),100 Kg,wholesale,21302.59
+2026-12-09,Onion,1 Kg,retail,49.56
+2026-12-09,Onion,100 Kg,wholesale,4226.91
+2026-12-09,Palm Oil (Packed),1 Kg,retail,149.95
+2026-12-09,Palm Oil (Packed),100 Kg,wholesale,14076.0
+2026-12-09,Potato,1 Kg,retail,23.03
+2026-12-09,Potato,100 Kg,wholesale,1712.02
+2026-12-09,Ragi (whole),1 kg,retail,56.22
+2026-12-09,Red Chillies (whole),100 gm,retail,30.99
+2026-12-09,Rice,1 Kg,retail,48.48
+2026-12-09,Rice,100 Kg,wholesale,4364.3
+2026-12-09,Salt Pack (Iodised),1 Kg,retail,22.47
+2026-12-09,Salt Pack (Iodised),100 Kg,wholesale,1883.77
+2026-12-09,Soya Oil (Packed),1 Kg,retail,169.71
+2026-12-09,Soya Oil (Packed),100 Kg,wholesale,15935.02
+2026-12-09,Sugar,1 Kg,retail,60.98
+2026-12-09,Sugar,100 Kg,wholesale,5656.3
+2026-12-09,Suji (whole),1 Kg,retail,48.15
+2026-12-09,Sunflower Oil (Packed),1 Kg,retail,191.07
+2026-12-09,Sunflower Oil (Packed),100 Kg,wholesale,18252.11
+2026-12-09,Tea Loose,1 Kg,retail,276.39
+2026-12-09,Tea Loose,100 Kg,wholesale,24586.05
+2026-12-09,Tomato,1 Kg,retail,36.02
+2026-12-09,Tomato,100 Kg,wholesale,2833.25
+2026-12-09,Tur/Arhar Dal,1 Kg,retail,136.97
+2026-12-09,Tur/Arhar Dal,100 Kg,wholesale,12794.8
+2026-12-09,Turmeric (powder),50 gm,retail,16.99
+2026-12-09,Urad Dal,1 Kg,retail,127.36
+2026-12-09,Urad Dal,100 Kg,wholesale,11830.75
+2026-12-09,Vanaspati (Packed),1 Kg,retail,170.13
+2026-12-09,Vanaspati (Packed),100 Kg,wholesale,15947.81
+2026-12-09,Wheat,1 Kg,retail,32.73
+2026-12-09,Wheat,100 Kg,wholesale,2947.24
+2026-12-11,Atta (Wheat),1 Kg,retail,38.17
+2026-12-11,Atta (Wheat),100 Kg,wholesale,3392.98
+2026-12-11,Bajra (whole),1 Kg,retail,39.09
+2026-12-11,Banana,1 Kg,retail,48.77
+2026-12-11,Besan,1 Kg,retail,100.48
+2026-12-11,Black Pepper (whole),100 gm,retail,89.58
+2026-12-11,Brinjal,1 Kg,retail,42.54
+2026-12-11,Broken Rice,1 Kg,retail,35.02
+2026-12-11,Broken Rice,100 Kg,wholesale,3073.81
+2026-12-11,Butter (Pasteurised),100 gm,retail,62.07
+2026-12-11,Coriander (whole),250 gm,retail,45.95
+2026-12-11,Cummin Seed (whole),100 gm,retail,41.02
+2026-12-11,Desi Ghee,1 Kg,retail,718.41
+2026-12-11,Eggs,1 Dozen,retail,85.82
+2026-12-11,Garlic,250 gm,retail,45.55
+2026-12-11,Ginger,250 gm,retail,30.62
+2026-12-11,Gram Dal,1 Kg,retail,96.75
+2026-12-11,Gram Dal,100 Kg,wholesale,8889.32
+2026-12-11,Gram Dal(Bharat Dal Adjusted),1 Kg,retail,91.23
+2026-12-11,Gram Dal(Bharat Dal Adjusted),100 Kg,wholesale,7564.92
+2026-12-11,Groundnut Oil (Packed),1 Kg,retail,212.9
+2026-12-11,Groundnut Oil (Packed),100 Kg,wholesale,20150.01
+2026-12-11,Gur,1 Kg,retail,67.48
+2026-12-11,Gur,100 Kg,wholesale,6017.79
+2026-12-11,Jowar (whole),1 Kg,retail,46.81
+2026-12-11,Maida (wheat),1 Kg,retail,43.2
+2026-12-11,Masoor Dal,1 Kg,retail,90.93
+2026-12-11,Masoor Dal,100 Kg,wholesale,8264.21
+2026-12-11,Milk (₹/ltr),1 Ltr,retail,62.51
+2026-12-11,Milk (₹/ltr),100 Ltr,wholesale,5897.79
+2026-12-11,Moong Dal,1 Kg,retail,115.72
+2026-12-11,Moong Dal,100 Kg,wholesale,10639.42
+2026-12-11,Mustard Oil (Packed),1 Kg,retail,224.98
+2026-12-11,Mustard Oil (Packed),100 Kg,wholesale,21333.2
+2026-12-11,Onion,1 Kg,retail,48.86
+2026-12-11,Onion,100 Kg,wholesale,4159.46
+2026-12-11,Palm Oil (Packed),1 Kg,retail,150.07
+2026-12-11,Palm Oil (Packed),100 Kg,wholesale,14103.77
+2026-12-11,Potato,1 Kg,retail,22.97
+2026-12-11,Potato,100 Kg,wholesale,1726.55
+2026-12-11,Ragi (whole),1 kg,retail,55.9
+2026-12-11,Red Chillies (whole),100 gm,retail,30.98
+2026-12-11,Rice,1 Kg,retail,48.55
+2026-12-11,Rice,100 Kg,wholesale,4382.74
+2026-12-11,Salt Pack (Iodised),1 Kg,retail,22.56
+2026-12-11,Salt Pack (Iodised),100 Kg,wholesale,1895.16
+2026-12-11,Soya Oil (Packed),1 Kg,retail,170.23
+2026-12-11,Soya Oil (Packed),100 Kg,wholesale,16003.98
+2026-12-11,Sugar,1 Kg,retail,60.94
+2026-12-11,Sugar,100 Kg,wholesale,5651.88
+2026-12-11,Suji (whole),1 Kg,retail,48.05
+2026-12-11,Sunflower Oil (Packed),1 Kg,retail,190.97
+2026-12-11,Sunflower Oil (Packed),100 Kg,wholesale,18231.92
+2026-12-11,Tea Loose,1 Kg,retail,276.7
+2026-12-11,Tea Loose,100 Kg,wholesale,24730.75
+2026-12-11,Tomato,1 Kg,retail,35.65
+2026-12-11,Tomato,100 Kg,wholesale,2817.42
+2026-12-11,Tur/Arhar Dal,1 Kg,retail,137.05
+2026-12-11,Tur/Arhar Dal,100 Kg,wholesale,12817.38
+2026-12-11,Turmeric (powder),50 gm,retail,17.0
+2026-12-11,Urad Dal,1 Kg,retail,127.41
+2026-12-11,Urad Dal,100 Kg,wholesale,11858.84
+2026-12-11,Vanaspati (Packed),1 Kg,retail,169.97
+2026-12-11,Vanaspati (Packed),100 Kg,wholesale,15959.0
+2026-12-11,Wheat,1 Kg,retail,32.77
+2026-12-11,Wheat,100 Kg,wholesale,2946.17
+2026-12-12,Atta (Wheat),1 Kg,retail,38.56
+2026-12-12,Atta (Wheat),100 Kg,wholesale,3441.1
+2026-12-12,Bajra (whole),1 Kg,retail,39.73
+2026-12-12,Banana,1 Kg,retail,48.42
+2026-12-12,Besan,1 Kg,retail,101.2
+2026-12-12,Black Pepper (whole),100 gm,retail,89.37
+2026-12-12,Brinjal,1 Kg,retail,42.31
+2026-12-12,Broken Rice,1 Kg,retail,33.61
+2026-12-12,Broken Rice,100 Kg,wholesale,2970.71
+2026-12-12,Butter (Pasteurised),100 gm,retail,62.26
+2026-12-12,Coriander (whole),250 gm,retail,46.19
+2026-12-12,Cummin Seed (whole),100 gm,retail,41.58
+2026-12-12,Desi Ghee,1 Kg,retail,721.2
+2026-12-12,Eggs,1 Dozen,retail,86.63
+2026-12-12,Garlic,250 gm,retail,45.53
+2026-12-12,Ginger,250 gm,retail,30.91
+2026-12-12,Gram Dal,1 Kg,retail,96.58
+2026-12-12,Gram Dal,100 Kg,wholesale,8925.41
+2026-12-12,Gram Dal(Bharat Dal Adjusted),1 Kg,retail,91.09
+2026-12-12,Gram Dal(Bharat Dal Adjusted),100 Kg,wholesale,7595.6
+2026-12-12,Groundnut Oil (Packed),1 Kg,retail,212.22
+2026-12-12,Groundnut Oil (Packed),100 Kg,wholesale,20170.56
+2026-12-12,Gur,1 Kg,retail,67.43
+2026-12-12,Gur,100 Kg,wholesale,6031.02
+2026-12-12,Jowar (whole),1 Kg,retail,47.58
+2026-12-12,Maida (wheat),1 Kg,retail,42.89
+2026-12-12,Masoor Dal,1 Kg,retail,90.2
+2026-12-12,Masoor Dal,100 Kg,wholesale,8195.34
+2026-12-12,Milk (₹/ltr),1 Ltr,retail,62.59
+2026-12-12,Milk (₹/ltr),100 Ltr,wholesale,5919.68
+2026-12-12,Moong Dal,1 Kg,retail,115.62
+2026-12-12,Moong Dal,100 Kg,wholesale,10661.62
+2026-12-12,Mustard Oil (Packed),1 Kg,retail,224.62
+2026-12-12,Mustard Oil (Packed),100 Kg,wholesale,21273.58
+2026-12-12,Onion,1 Kg,retail,48.25
+2026-12-12,Onion,100 Kg,wholesale,4117.51
+2026-12-12,Palm Oil (Packed),1 Kg,retail,149.4
+2026-12-12,Palm Oil (Packed),100 Kg,wholesale,14041.6
+2026-12-12,Potato,1 Kg,retail,22.19
+2026-12-12,Potato,100 Kg,wholesale,1650.66
+2026-12-12,Ragi (whole),1 kg,retail,56.51
+2026-12-12,Red Chillies (whole),100 gm,retail,31.13
+2026-12-12,Rice,1 Kg,retail,47.29
+2026-12-12,Rice,100 Kg,wholesale,4259.44
+2026-12-12,Salt Pack (Iodised),1 Kg,retail,22.64
+2026-12-12,Salt Pack (Iodised),100 Kg,wholesale,1914.5
+2026-12-12,Soya Oil (Packed),1 Kg,retail,169.54
+2026-12-12,Soya Oil (Packed),100 Kg,wholesale,15943.88
+2026-12-12,Sugar,1 Kg,retail,61.41
+2026-12-12,Sugar,100 Kg,wholesale,5696.13
+2026-12-12,Suji (whole),1 Kg,retail,47.65
+2026-12-12,Sunflower Oil (Packed),1 Kg,retail,190.39
+2026-12-12,Sunflower Oil (Packed),100 Kg,wholesale,18185.91
+2026-12-12,Tea Loose,1 Kg,retail,273.04
+2026-12-12,Tea Loose,100 Kg,wholesale,24419.36
+2026-12-12,Tomato,1 Kg,retail,35.48
+2026-12-12,Tomato,100 Kg,wholesale,2797.77
+2026-12-12,Tur/Arhar Dal,1 Kg,retail,136.93
+2026-12-12,Tur/Arhar Dal,100 Kg,wholesale,12818.39
+2026-12-12,Turmeric (powder),50 gm,retail,16.96
+2026-12-12,Urad Dal,1 Kg,retail,126.93
+2026-12-12,Urad Dal,100 Kg,wholesale,11855.87
+2026-12-12,Vanaspati (Packed),1 Kg,retail,169.68
+2026-12-12,Vanaspati (Packed),100 Kg,wholesale,15936.57
+2026-12-12,Wheat,1 Kg,retail,33.11
+2026-12-12,Wheat,100 Kg,wholesale,2987.3
+2026-12-13,Atta (Wheat),1 Kg,retail,38.43
+2026-12-13,Atta (Wheat),100 Kg,wholesale,3428.15
+2026-12-13,Bajra (whole),1 Kg,retail,39.2
+2026-12-13,Banana,1 Kg,retail,46.24
+2026-12-13,Besan,1 Kg,retail,100.44
+2026-12-13,Black Pepper (whole),100 gm,retail,89.38
+2026-12-13,Brinjal,1 Kg,retail,39.88
+2026-12-13,Broken Rice,1 Kg,retail,33.55
+2026-12-13,Broken Rice,100 Kg,wholesale,2955.73
+2026-12-13,Butter (Pasteurised),100 gm,retail,62.32
+2026-12-13,Coriander (whole),250 gm,retail,45.52
+2026-12-13,Cummin Seed (whole),100 gm,retail,40.35
+2026-12-13,Desi Ghee,1 Kg,retail,722.55
+2026-12-13,Eggs,1 Dozen,retail,86.01
+2026-12-13,Garlic,250 gm,retail,44.75
+2026-12-13,Ginger,250 gm,retail,30.06
+2026-12-13,Gram Dal,1 Kg,retail,95.82
+2026-12-13,Gram Dal,100 Kg,wholesale,8869.36
+2026-12-13,Gram Dal(Bharat Dal Adjusted),1 Kg,retail,90.45
+2026-12-13,Gram Dal(Bharat Dal Adjusted),100 Kg,wholesale,7547.96
+2026-12-13,Groundnut Oil (Packed),1 Kg,retail,211.84
+2026-12-13,Groundnut Oil (Packed),100 Kg,wholesale,20091.74
+2026-12-13,Gur,1 Kg,retail,66.28
+2026-12-13,Gur,100 Kg,wholesale,5935.48
+2026-12-13,Jowar (whole),1 Kg,retail,47.03
+2026-12-13,Maida (wheat),1 Kg,retail,42.05
+2026-12-13,Masoor Dal,1 Kg,retail,89.3
+2026-12-13,Masoor Dal,100 Kg,wholesale,8116.26
+2026-12-13,Milk (₹/ltr),1 Ltr,retail,61.63
+2026-12-13,Milk (₹/ltr),100 Ltr,wholesale,5837.57
+2026-12-13,Moong Dal,1 Kg,retail,114.82
+2026-12-13,Moong Dal,100 Kg,wholesale,10578.07
+2026-12-13,Mustard Oil (Packed),1 Kg,retail,224.44
+2026-12-13,Mustard Oil (Packed),100 Kg,wholesale,21188.81
+2026-12-13,Onion,1 Kg,retail,46.15
+2026-12-13,Onion,100 Kg,wholesale,3906.69
+2026-12-13,Palm Oil (Packed),1 Kg,retail,148.34
+2026-12-13,Palm Oil (Packed),100 Kg,wholesale,13944.61
+2026-12-13,Potato,1 Kg,retail,21.97
+2026-12-13,Potato,100 Kg,wholesale,1610.09
+2026-12-13,Ragi (whole),1 kg,retail,56.4
+2026-12-13,Red Chillies (whole),100 gm,retail,30.61
+2026-12-13,Rice,1 Kg,retail,47.83
+2026-12-13,Rice,100 Kg,wholesale,4290.26
+2026-12-13,Salt Pack (Iodised),1 Kg,retail,22.9
+2026-12-13,Salt Pack (Iodised),100 Kg,wholesale,1942.34
+2026-12-13,Soya Oil (Packed),1 Kg,retail,169.28
+2026-12-13,Soya Oil (Packed),100 Kg,wholesale,15898.08
+2026-12-13,Sugar,1 Kg,retail,60.65
+2026-12-13,Sugar,100 Kg,wholesale,5642.78
+2026-12-13,Suji (whole),1 Kg,retail,45.79
+2026-12-13,Sunflower Oil (Packed),1 Kg,retail,190.01
+2026-12-13,Sunflower Oil (Packed),100 Kg,wholesale,18140.08
+2026-12-13,Tea Loose,1 Kg,retail,264.67
+2026-12-13,Tea Loose,100 Kg,wholesale,23859.89
+2026-12-13,Tomato,1 Kg,retail,32.35
+2026-12-13,Tomato,100 Kg,wholesale,2515.65
+2026-12-13,Tur/Arhar Dal,1 Kg,retail,136.43
+2026-12-13,Tur/Arhar Dal,100 Kg,wholesale,12790.5
+2026-12-13,Turmeric (powder),50 gm,retail,16.7
+2026-12-13,Urad Dal,1 Kg,retail,127.05
+2026-12-13,Urad Dal,100 Kg,wholesale,11858.87
+2026-12-13,Vanaspati (Packed),1 Kg,retail,167.9
+2026-12-13,Vanaspati (Packed),100 Kg,wholesale,15759.04
+2026-12-13,Wheat,1 Kg,retail,33.17
+2026-12-13,Wheat,100 Kg,wholesale,2983.06
+2026-12-14,Atta (Wheat),1 Kg,retail,38.24
+2026-12-14,Atta (Wheat),100 Kg,wholesale,3405.73
+2026-12-14,Bajra (whole),1 Kg,retail,38.98
+2026-12-14,Banana,1 Kg,retail,48.77
+2026-12-14,Besan,1 Kg,retail,100.66
+2026-12-14,Black Pepper (whole),100 gm,retail,89.68
+2026-12-14,Brinjal,1 Kg,retail,42.76
+2026-12-14,Broken Rice,1 Kg,retail,34.93
+2026-12-14,Broken Rice,100 Kg,wholesale,3072.13
+2026-12-14,Butter (Pasteurised),100 gm,retail,62.06
+2026-12-14,Coriander (whole),250 gm,retail,45.96
+2026-12-14,Cummin Seed (whole),100 gm,retail,41.14
+2026-12-14,Desi Ghee,1 Kg,retail,717.3
+2026-12-14,Eggs,1 Dozen,retail,86.01
+2026-12-14,Garlic,250 gm,retail,45.59
+2026-12-14,Ginger,250 gm,retail,30.76
+2026-12-14,Gram Dal,1 Kg,retail,96.8
+2026-12-14,Gram Dal,100 Kg,wholesale,8890.2
+2026-12-14,Gram Dal(Bharat Dal Adjusted),1 Kg,retail,91.28
+2026-12-14,Gram Dal(Bharat Dal Adjusted),100 Kg,wholesale,7565.67
+2026-12-14,Groundnut Oil (Packed),1 Kg,retail,212.97
+2026-12-14,Groundnut Oil (Packed),100 Kg,wholesale,20140.82
+2026-12-14,Gur,1 Kg,retail,67.43
+2026-12-14,Gur,100 Kg,wholesale,6001.52
+2026-12-14,Jowar (whole),1 Kg,retail,46.68
+2026-12-14,Maida (wheat),1 Kg,retail,43.21
+2026-12-14,Masoor Dal,1 Kg,retail,90.95
+2026-12-14,Masoor Dal,100 Kg,wholesale,8257.92
+2026-12-14,Milk (₹/ltr),1 Ltr,retail,62.51
+2026-12-14,Milk (₹/ltr),100 Ltr,wholesale,5887.32
+2026-12-14,Moong Dal,1 Kg,retail,115.73
+2026-12-14,Moong Dal,100 Kg,wholesale,10625.76
+2026-12-14,Mustard Oil (Packed),1 Kg,retail,225.15
+2026-12-14,Mustard Oil (Packed),100 Kg,wholesale,21422.91
+2026-12-14,Onion,1 Kg,retail,47.95
+2026-12-14,Onion,100 Kg,wholesale,4074.56
+2026-12-14,Palm Oil (Packed),1 Kg,retail,149.68
+2026-12-14,Palm Oil (Packed),100 Kg,wholesale,14044.02
+2026-12-14,Potato,1 Kg,retail,22.89
+2026-12-14,Potato,100 Kg,wholesale,1716.22
+2026-12-14,Ragi (whole),1 kg,retail,55.96
+2026-12-14,Red Chillies (whole),100 gm,retail,30.96
+2026-12-14,Rice,1 Kg,retail,48.42
+2026-12-14,Rice,100 Kg,wholesale,4377.55
+2026-12-14,Salt Pack (Iodised),1 Kg,retail,22.62
+2026-12-14,Salt Pack (Iodised),100 Kg,wholesale,1901.08
+2026-12-14,Soya Oil (Packed),1 Kg,retail,170.08
+2026-12-14,Soya Oil (Packed),100 Kg,wholesale,15979.53
+2026-12-14,Sugar,1 Kg,retail,60.98
+2026-12-14,Sugar,100 Kg,wholesale,5655.5
+2026-12-14,Suji (whole),1 Kg,retail,48.04
+2026-12-14,Sunflower Oil (Packed),1 Kg,retail,190.84
+2026-12-14,Sunflower Oil (Packed),100 Kg,wholesale,18216.15
+2026-12-14,Tea Loose,1 Kg,retail,277.23
+2026-12-14,Tea Loose,100 Kg,wholesale,24669.54
+2026-12-14,Tomato,1 Kg,retail,35.5
+2026-12-14,Tomato,100 Kg,wholesale,2808.04
+2026-12-14,Tur/Arhar Dal,1 Kg,retail,136.87
+2026-12-14,Tur/Arhar Dal,100 Kg,wholesale,12800.57
+2026-12-14,Turmeric (powder),50 gm,retail,17.02
+2026-12-14,Urad Dal,1 Kg,retail,127.39
+2026-12-14,Urad Dal,100 Kg,wholesale,11852.68
+2026-12-14,Vanaspati (Packed),1 Kg,retail,169.95
+2026-12-14,Vanaspati (Packed),100 Kg,wholesale,15922.53
+2026-12-14,Wheat,1 Kg,retail,32.86
+2026-12-14,Wheat,100 Kg,wholesale,2955.23
+2026-12-15,Atta (Wheat),1 Kg,retail,38.13
+2026-12-15,Atta (Wheat),100 Kg,wholesale,3395.27
+2026-12-15,Bajra (whole),1 Kg,retail,39.18
+2026-12-15,Banana,1 Kg,retail,48.49
+2026-12-15,Besan,1 Kg,retail,100.25
+2026-12-15,Black Pepper (whole),100 gm,retail,89.56
+2026-12-15,Brinjal,1 Kg,retail,42.41
+2026-12-15,Broken Rice,1 Kg,retail,34.86
+2026-12-15,Broken Rice,100 Kg,wholesale,3060.62
+2026-12-15,Butter (Pasteurised),100 gm,retail,62.03
+2026-12-15,Coriander (whole),250 gm,retail,45.92
+2026-12-15,Cummin Seed (whole),100 gm,retail,40.6
+2026-12-15,Desi Ghee,1 Kg,retail,717.41
+2026-12-15,Eggs,1 Dozen,retail,86.14
+2026-12-15,Garlic,250 gm,retail,45.32
+2026-12-15,Ginger,250 gm,retail,30.5
+2026-12-15,Gram Dal,1 Kg,retail,96.57
+2026-12-15,Gram Dal,100 Kg,wholesale,8875.55
+2026-12-15,Gram Dal(Bharat Dal Adjusted),1 Kg,retail,91.09
+2026-12-15,Gram Dal(Bharat Dal Adjusted),100 Kg,wholesale,7553.21
+2026-12-15,Groundnut Oil (Packed),1 Kg,retail,213.2
+2026-12-15,Groundnut Oil (Packed),100 Kg,wholesale,20174.86
+2026-12-15,Gur,1 Kg,retail,67.06
+2026-12-15,Gur,100 Kg,wholesale,5994.71
+2026-12-15,Jowar (whole),1 Kg,retail,46.8
+2026-12-15,Maida (wheat),1 Kg,retail,43.08
+2026-12-15,Masoor Dal,1 Kg,retail,90.71
+2026-12-15,Masoor Dal,100 Kg,wholesale,8243.08
+2026-12-15,Milk (₹/ltr),1 Ltr,retail,62.31
+2026-12-15,Milk (₹/ltr),100 Ltr,wholesale,5869.12
+2026-12-15,Moong Dal,1 Kg,retail,115.54
+2026-12-15,Moong Dal,100 Kg,wholesale,10627.51
+2026-12-15,Mustard Oil (Packed),1 Kg,retail,225.17
+2026-12-15,Mustard Oil (Packed),100 Kg,wholesale,21328.35
+2026-12-15,Onion,1 Kg,retail,47.04
+2026-12-15,Onion,100 Kg,wholesale,3999.87
+2026-12-15,Palm Oil (Packed),1 Kg,retail,149.23
+2026-12-15,Palm Oil (Packed),100 Kg,wholesale,14003.54
+2026-12-15,Potato,1 Kg,retail,22.78
+2026-12-15,Potato,100 Kg,wholesale,1715.26
+2026-12-15,Ragi (whole),1 kg,retail,56.1
+2026-12-15,Red Chillies (whole),100 gm,retail,30.88
+2026-12-15,Rice,1 Kg,retail,48.22
+2026-12-15,Rice,100 Kg,wholesale,4348.1
+2026-12-15,Salt Pack (Iodised),1 Kg,retail,22.5
+2026-12-15,Salt Pack (Iodised),100 Kg,wholesale,1885.64
+2026-12-15,Soya Oil (Packed),1 Kg,retail,169.86
+2026-12-15,Soya Oil (Packed),100 Kg,wholesale,15960.82
+2026-12-15,Sugar,1 Kg,retail,60.8
+2026-12-15,Sugar,100 Kg,wholesale,5635.85
+2026-12-15,Suji (whole),1 Kg,retail,47.68
+2026-12-15,Sunflower Oil (Packed),1 Kg,retail,190.95
+2026-12-15,Sunflower Oil (Packed),100 Kg,wholesale,18223.73
+2026-12-15,Tea Loose,1 Kg,retail,274.42
+2026-12-15,Tea Loose,100 Kg,wholesale,24595.32
+2026-12-15,Tomato,1 Kg,retail,34.95
+2026-12-15,Tomato,100 Kg,wholesale,2782.48
+2026-12-15,Tur/Arhar Dal,1 Kg,retail,137.08
+2026-12-15,Tur/Arhar Dal,100 Kg,wholesale,12809.55
+2026-12-15,Turmeric (powder),50 gm,retail,17.03
+2026-12-15,Urad Dal,1 Kg,retail,127.3
+2026-12-15,Urad Dal,100 Kg,wholesale,11840.0
+2026-12-15,Vanaspati (Packed),1 Kg,retail,169.75
+2026-12-15,Vanaspati (Packed),100 Kg,wholesale,15913.35
+2026-12-15,Wheat,1 Kg,retail,32.8
+2026-12-15,Wheat,100 Kg,wholesale,2946.62
+2026-12-16,Atta (Wheat),1 Kg,retail,38.08
+2026-12-16,Atta (Wheat),100 Kg,wholesale,3395.52
+2026-12-16,Bajra (whole),1 Kg,retail,39.05
+2026-12-16,Banana,1 Kg,retail,48.52
+2026-12-16,Besan,1 Kg,retail,100.59
+2026-12-16,Black Pepper (whole),100 gm,retail,89.68
+2026-12-16,Brinjal,1 Kg,retail,42.35
+2026-12-16,Broken Rice,1 Kg,retail,34.89
+2026-12-16,Broken Rice,100 Kg,wholesale,3060.01
+2026-12-16,Butter (Pasteurised),100 gm,retail,62.1
+2026-12-16,Coriander (whole),250 gm,retail,46.1
+2026-12-16,Cummin Seed (whole),100 gm,retail,41.05
+2026-12-16,Desi Ghee,1 Kg,retail,718.18
+2026-12-16,Eggs,1 Dozen,retail,86.4
+2026-12-16,Garlic,250 gm,retail,45.57
+2026-12-16,Ginger,250 gm,retail,30.44
+2026-12-16,Gram Dal,1 Kg,retail,96.94
+2026-12-16,Gram Dal,100 Kg,wholesale,8905.72
+2026-12-16,Gram Dal(Bharat Dal Adjusted),1 Kg,retail,91.4
+2026-12-16,Gram Dal(Bharat Dal Adjusted),100 Kg,wholesale,7578.86
+2026-12-16,Groundnut Oil (Packed),1 Kg,retail,213.4
+2026-12-16,Groundnut Oil (Packed),100 Kg,wholesale,20139.1
+2026-12-16,Gur,1 Kg,retail,67.28
+2026-12-16,Gur,100 Kg,wholesale,5992.33
+2026-12-16,Jowar (whole),1 Kg,retail,46.92
+2026-12-16,Maida (wheat),1 Kg,retail,43.12
+2026-12-16,Masoor Dal,1 Kg,retail,90.77
+2026-12-16,Masoor Dal,100 Kg,wholesale,8251.21
+2026-12-16,Milk (₹/ltr),1 Ltr,retail,62.48
+2026-12-16,Milk (₹/ltr),100 Ltr,wholesale,5887.38
+2026-12-16,Moong Dal,1 Kg,retail,115.7
+2026-12-16,Moong Dal,100 Kg,wholesale,10637.59
+2026-12-16,Mustard Oil (Packed),1 Kg,retail,225.29
+2026-12-16,Mustard Oil (Packed),100 Kg,wholesale,21346.69
+2026-12-16,Onion,1 Kg,retail,46.72
+2026-12-16,Onion,100 Kg,wholesale,3976.17
+2026-12-16,Palm Oil (Packed),1 Kg,retail,149.43
+2026-12-16,Palm Oil (Packed),100 Kg,wholesale,14018.84
+2026-12-16,Potato,1 Kg,retail,22.72
+2026-12-16,Potato,100 Kg,wholesale,1708.48
+2026-12-16,Ragi (whole),1 kg,retail,56.28
+2026-12-16,Red Chillies (whole),100 gm,retail,30.97
+2026-12-16,Rice,1 Kg,retail,48.17
+2026-12-16,Rice,100 Kg,wholesale,4341.94
+2026-12-16,Salt Pack (Iodised),1 Kg,retail,22.61
+2026-12-16,Salt Pack (Iodised),100 Kg,wholesale,1893.43
+2026-12-16,Soya Oil (Packed),1 Kg,retail,169.68
+2026-12-16,Soya Oil (Packed),100 Kg,wholesale,15931.17
+2026-12-16,Sugar,1 Kg,retail,60.97
+2026-12-16,Sugar,100 Kg,wholesale,5651.19
+2026-12-16,Suji (whole),1 Kg,retail,47.84
+2026-12-16,Sunflower Oil (Packed),1 Kg,retail,191.05
+2026-12-16,Sunflower Oil (Packed),100 Kg,wholesale,18223.63
+2026-12-16,Tea Loose,1 Kg,retail,276.45
+2026-12-16,Tea Loose,100 Kg,wholesale,24603.58
+2026-12-16,Tomato,1 Kg,retail,35.09
+2026-12-16,Tomato,100 Kg,wholesale,2781.2
+2026-12-16,Tur/Arhar Dal,1 Kg,retail,137.07
+2026-12-16,Tur/Arhar Dal,100 Kg,wholesale,12802.2
+2026-12-16,Turmeric (powder),50 gm,retail,17.03
+2026-12-16,Urad Dal,1 Kg,retail,127.4
+2026-12-16,Urad Dal,100 Kg,wholesale,11853.95
+2026-12-16,Vanaspati (Packed),1 Kg,retail,169.46
+2026-12-16,Vanaspati (Packed),100 Kg,wholesale,15872.62
+2026-12-16,Wheat,1 Kg,retail,32.78
+2026-12-16,Wheat,100 Kg,wholesale,2952.41
